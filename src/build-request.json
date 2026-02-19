@@ -1,0 +1,116 @@
+{
+  "kind": "build_request",
+  "title": "Create social work website",
+  "projectName": "Social Work Hub",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a homepage that introduces the social work organization with a hero section, mission statement, and call-to-action sections",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage displays a hero section with organization name and tagline",
+        "Mission statement is clearly visible on the homepage",
+        "Call-to-action buttons guide users to key sections"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create an About page that describes the organization's history, values, and team members",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About page includes organization history section",
+        "Core values are listed and described",
+        "Team members can be displayed with photos and bios"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Services page that lists and describes the social work services offered",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services page displays multiple service categories",
+        "Each service has a title, description, and relevant details",
+        "Services are presented in an organized, easy-to-scan format"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a Contact page with a contact form that allows visitors to send inquiries",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form includes fields for name, email, subject, and message",
+        "Form validates input before submission",
+        "Backend stores submitted contact inquiries",
+        "User receives confirmation after successful submission"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement navigation between Homepage, About, Services, and Contact pages",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation menu is visible on all pages",
+        "Users can navigate between all main pages",
+        "Current page is visually indicated in the navigation"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Apply a warm, professional, and accessible visual design theme with earth tones and clean typography that conveys trust and community support",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme uses warm, inviting earth tones",
+        "Typography is highly readable and professional",
+        "Design conveys trustworthiness and approachability",
+        "Visual theme is applied consistently across all pages"
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "User authentication or login system",
+    "Payment processing",
+    "Database of case files or client records",
+    "Appointment scheduling system",
+    "Blog or news section"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional hero banner image showing diverse community members or hands helping, conveying compassion and support (hero-banner.dim_1200x600.png)",
+      "Icon representing community support or social connection for services section (community-icon.dim_128x128.png)",
+      "Icon representing guidance or counseling for services section (guidance-icon.dim_128x128.png)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A website for social work purposes",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Professional hero banner image showing diverse community members or hands helping, conveying compassion and support (hero-banner.dim_1200x600.png)\n- Icon representing community support or social connection for services section (community-icon.dim_128x128.png)\n- Icon representing guidance or counseling for services section (guidance-icon.dim_128x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-homepage-that-introduces-the-social-work-organization-with-a-hero-section-mission-statement-and-call-to-action-sections",
+      "title": "Create a homepage that introduces the social work organization with a hero section, mission statement, and call-to-action sections",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-page-that-describes-the-organization-s-history-values-and-team-members",
+      "title": "Create an About page that describes the organization's history, values, and team members",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-page-that-lists-and-describes-the-social-work-services-offered",
+      "title": "Create a Services page that lists and describes the social work services offered",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-page-with-a-contact-form-that-allows-visitors-to-send-inquiries",
+      "title": "Create a Contact page with a contact form that allows visitors to send inquiries",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-navigation-between-homepage-about-services-and-contact-pages",
+      "title": "Implement navigation between Homepage, About, Services, and Contact pages",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-warm-professional-and-accessible-visual-design-theme-with-earth-tones-and-clean-typography-that-conveys-trust-and-community-support",
+      "title": "Apply a warm, professional, and accessible visual design theme with earth tones and clean typography that conveys trust and community support",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "gameProjectType": "none",
+  "projectName": "Social Work Hub",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

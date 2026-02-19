@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Motoko actor defining an Inquiry type and submitInquiry function that stores contact form submissions in a List.",
+  "feature_evidence.json": "Feature evidence report documenting six implemented features including homepage, about page, services page, contact form, navigation, and visual design theme with associated files and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of 11 frontend files describing React components, pages, routing, styling, and backend integration for a social work organization website.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables defining a warm earth-tone color system in OKLCH format for both light and dark modes.",
+  "frontend/index.html": "HTML entry point for the React application with root div and module script reference to main.tsx.",
+  "frontend/src/App.tsx": "Root application component configuring TanStack Router with routes for Home, About, Services, and Contact pages within a shared Layout.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying organization info, quick navigation links, and attribution with dynamic year and Caffeine.ai link.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper providing consistent Navigation header and Footer structure around page content using React Router Outlet.",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation header with logo, desktop/mobile menus, and active route highlighting using TanStack Router.",
+  "frontend/src/hooks/useActor.ts": "React Query hook managing ICP actor creation with Internet Identity authentication, automatically invalidating dependent queries on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle.",
+  "frontend/src/hooks/useQueries.ts": "React Query mutation hook for submitting contact inquiries to the backend actor with cache invalidation.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a warm earth-tone color scheme for both light and dark modes, including primary, secondary, accent, and chart colors.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClient for data fetching and InternetIdentityProvider for authentication, rendering the main App component.",
+  "frontend/src/pages/AboutPage.tsx": "About page displaying organization history, team member profiles with avatars, and core values (Excellence, Integrity, Respect, Innovation) using card-based layouts.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with a validated form for submitting inquiries to the backend actor, displaying contact information cards and handling form submission with success/error states.",
+  "frontend/src/pages/HomePage.tsx": "Landing page featuring a hero section with background image, mission statement, and core values (Compassion, Community) displayed in card components with icons.",
+  "frontend/src/pages/ServicesPage.tsx": "Services page showcasing six service categories (Individual Counseling, Family Support, Housing, Youth Programs, Employment, Crisis Intervention) in a responsive grid layout with icons and feature lists.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom colors using OKLCH color space, container settings, font families, border radius variables, animations, and typography/container-queries plugins.",
+  "project_state.json": "Project configuration for a social work organization website with homepage, about, services, and contact pages. Defines required images (hero banner, community and guidance icons) and six implemented features including navigation and warm, accessible design theme."
+}
